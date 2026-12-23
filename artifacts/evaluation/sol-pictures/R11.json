@@ -1,0 +1,54 @@
+{
+  "id": "R11",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 2280,
+    "input": 928,
+    "output": 42,
+    "cost": 0.002276,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Save CSV",
+      "source": "image",
+      "reason": "The button label changed from “Export” to “Save CSV.”"
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Save CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Export.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 2280,
+  "started": "2026-12-22T19:07:09.883Z",
+  "ended": "2026-12-22T19:07:12.163Z",
+  "hash": "882eff921f1b3a838e6d98e55390ba53794e8a3864d49c29ab89242a04277431",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 928,
+    "output_tokens": 42,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Save CSV\",\"source\":\"image\",\"reason\":\"The button label changed from “Export” to “Save CSV.”\"}",
+  "cost": 0.002276
+}

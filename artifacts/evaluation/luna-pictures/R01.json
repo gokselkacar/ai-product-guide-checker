@@ -1,0 +1,45 @@
+{
+  "id": "R01",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "digest": "hosted:gpt-6-luna",
+    "ms": 1646,
+    "input": 911,
+    "output": 94,
+    "cost": 0.00013810000000000002,
+    "answer": {
+      "finding": "style",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The Export CSV button remains in the same position and changes from purple to teal."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1646,
+  "started": "2026-12-22T19:21:05.464Z",
+  "ended": "2026-12-22T19:21:07.109Z",
+  "hash": "38fe8d3c2c024f99e76f38b15f45cfd608f6db408e0774f23216bb8caf6e2b72",
+  "model": "gpt-6-luna",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 94,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 47
+    }
+  },
+  "content": "{\"finding\":\"style\",\"step\":\"3\",\"label\":\"Export CSV\",\"source\":\"image\",\"reason\":\"The Export CSV button remains in the same position and changes from purple to teal.\"}",
+  "cost": 0.00013810000000000002
+}

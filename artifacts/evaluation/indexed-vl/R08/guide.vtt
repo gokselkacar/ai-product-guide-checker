@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Open Reports and choose Weekly sales.
+
+00:00:08.000 --> 00:00:16.000
+Set the region to West for Mar 2 - 8, 2026.
+
+00:00:16.000 --> 00:00:20.000
+Choose Export.
+
+00:00:20.000 --> 00:00:30.000
+Check that the file contains one daily total for each date, all for West.

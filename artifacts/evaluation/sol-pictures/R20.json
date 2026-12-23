@@ -1,0 +1,53 @@
+{
+  "id": "R20",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 2562,
+    "input": 929,
+    "output": 61,
+    "cost": 0.002468,
+    "answer": {
+      "finding": "unsure",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The new report shows two export candidates: “Get CSV” and “Save filtered CSV.”"
+    }
+  },
+  "notice": {
+    "action": "uncertain",
+    "step": 3,
+    "why": "The images alone do not settle the change."
+  },
+  "stale": null,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Export.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 2562,
+  "started": "2026-12-22T19:07:27.094Z",
+  "ended": "2026-12-22T19:07:29.656Z",
+  "hash": "2edb2462e17d9373c4568a8282f7d5717cdeee96447c69455692fe9cc3edc78f",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 929,
+    "output_tokens": 61,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\n  \"finding\": \"unsure\",\n  \"step\": \"3\",\n  \"label\": \"\",\n  \"source\": \"image\",\n  \"reason\": \"The new report shows two export candidates: “Get CSV” and “Save filtered CSV.”\"\n}",
+  "cost": 0.002468
+}

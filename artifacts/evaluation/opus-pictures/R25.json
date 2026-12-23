@@ -1,0 +1,45 @@
+{
+  "id": "R25",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "digest": "hosted:claude-opus-5-6",
+    "ms": 2117,
+    "input": 1404,
+    "output": 63,
+    "cost": 0.006876,
+    "answer": {
+      "finding": "moved",
+      "step": "3",
+      "label": "Export",
+      "source": "image",
+      "reason": "The Export button moved from the top right of the report to the lower left below the order count, with its text unchanged."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 2117,
+  "started": "2026-12-22T19:46:12.082Z",
+  "ended": "2026-12-22T19:46:14.199Z",
+  "hash": "c634b3c967a8bf724cf54466eae652961e1ebb33507ddc9860f01e391ae36ab5",
+  "model": "claude-opus-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1404,
+    "output_tokens": 63,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\"finding\":\"moved\",\"step\":\"3\",\"label\":\"Export\",\"source\":\"image\",\"reason\":\"The Export button moved from the top right of the report to the lower left below the order count, with its text unchanged.\"}",
+  "cost": 0.006876
+}

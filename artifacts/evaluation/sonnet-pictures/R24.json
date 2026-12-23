@@ -1,0 +1,54 @@
+{
+  "id": "R24",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-6",
+    "digest": "hosted:claude-sonnet-5-6",
+    "ms": 1667,
+    "input": 1402,
+    "output": 119,
+    "cost": 0.003994,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Download data",
+      "source": "image",
+      "reason": "The export button's text changed from \"Get file\" to \"Download data\"."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Download data.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Get file.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 1667,
+  "started": "2026-12-22T19:45:13.997Z",
+  "ended": "2026-12-22T19:45:15.664Z",
+  "hash": "0d0f1ea146ace536f92fe01c8e74b8b7e0359c8059cf01ad086e509fcf9f509f",
+  "model": "claude-sonnet-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1402,
+    "output_tokens": 119,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 62
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Download data\",\"source\":\"image\",\"reason\":\"The export button's text changed from \\\"Get file\\\" to \\\"Download data\\\".\"}",
+  "cost": 0.003994
+}

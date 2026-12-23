@@ -1,0 +1,53 @@
+{
+  "id": "R16",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "digest": "hosted:gpt-6.1-terra",
+    "ms": 1927,
+    "input": 915,
+    "output": 75,
+    "cost": 0.00129,
+    "answer": {
+      "finding": "unsure",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The new report has two export buttons: Get CSV and Save filtered CSV."
+    }
+  },
+  "notice": {
+    "action": "uncertain",
+    "step": 3,
+    "why": "The images alone do not settle the change."
+  },
+  "stale": null,
+  "cue": {
+    "step": 3,
+    "start": 18,
+    "end": 22,
+    "text": "Choose Get file in the top right.",
+    "frame": 450,
+    "pts": 18
+  },
+  "decisionMs": 1927,
+  "started": "2026-12-22T19:19:52.214Z",
+  "ended": "2026-12-22T19:19:54.141Z",
+  "hash": "08fe6a3d5e60a0f4ea6099d0c328aaa92c57ed66da732edcd59fb12d831fe00d",
+  "model": "gpt-6.1-terra",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 915,
+    "output_tokens": 75,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 31
+    }
+  },
+  "content": "{\"finding\":\"unsure\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The new report has two export buttons: Get CSV and Save filtered CSV.\"}",
+  "cost": 0.00129
+}

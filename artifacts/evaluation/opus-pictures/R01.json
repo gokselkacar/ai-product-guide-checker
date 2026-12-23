@@ -1,0 +1,45 @@
+{
+  "id": "R01",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "digest": "hosted:claude-opus-5-6",
+    "ms": 1457,
+    "input": 1404,
+    "output": 56,
+    "cost": 0.006736,
+    "answer": {
+      "finding": "style",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The export button changed from purple to green, while its text and position stayed the same."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1457,
+  "started": "2026-12-22T19:45:29.069Z",
+  "ended": "2026-12-22T19:45:30.527Z",
+  "hash": "b59a05cf8c3bf46d29f05e1b67432adeff93e4c25d2b5bd8e57095d576260835",
+  "model": "claude-opus-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1404,
+    "output_tokens": 56,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\"finding\":\"style\",\"step\":\"3\",\"label\":\"Export CSV\",\"source\":\"image\",\"reason\":\"The export button changed from purple to green, while its text and position stayed the same.\"}",
+  "cost": 0.006736
+}

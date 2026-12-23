@@ -1,0 +1,54 @@
+{
+  "id": "R05",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1445,
+    "input": 1373,
+    "output": 204,
+    "cost": 0.00023930000000000002,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Download weekly CSV",
+      "source": "image",
+      "reason": "The top-right button moved from Get file to Download weekly CSV, with the same position and purple styling."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Download weekly CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 17,
+    "end": 21,
+    "text": "Choose Get file in the top right.",
+    "frame": 425,
+    "pts": 17
+  },
+  "decisionMs": 1445,
+  "started": "2026-12-22T19:42:36.975Z",
+  "ended": "2026-12-22T19:42:38.420Z",
+  "hash": "21a9851b16e531d373cb6f8ce0f57568d9beb4f8c3e4c43b032bd4f07527e180",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1373,
+    "output_tokens": 204,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 135
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Download weekly CSV\",\"source\":\"image\",\"reason\":\"The top-right button moved from Get file to Download weekly CSV, with the same position and purple styling.\"}",
+  "cost": 0.00023930000000000002
+}

@@ -1,0 +1,54 @@
+{
+  "id": "R13",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "digest": "hosted:gpt-6-luna",
+    "ms": 1524,
+    "input": 911,
+    "output": 86,
+    "cost": 0.00013410000000000003,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Download CSV",
+      "source": "image",
+      "reason": "The button text changed from “Save report” to “Download CSV”."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Download CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 17,
+    "end": 21,
+    "text": "Choose Save report.",
+    "frame": 425,
+    "pts": 17
+  },
+  "decisionMs": 1524,
+  "started": "2026-12-22T19:21:28.975Z",
+  "ended": "2026-12-22T19:21:30.499Z",
+  "hash": "6ae85900058b7781d2f317a1aa0311facdcb9eac91a90ea9e6bf45730af6d7b2",
+  "model": "gpt-6-luna",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 86,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Download CSV\",\"source\":\"image\",\"reason\":\"The button text changed from “Save report” to “Download CSV”.\"}",
+  "cost": 0.00013410000000000003
+}

@@ -1,0 +1,53 @@
+{
+  "id": "R27",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 1596,
+    "input": 928,
+    "output": 56,
+    "cost": 0.002416,
+    "answer": {
+      "finding": "missing",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The old report shows an Export button, but the new report does not."
+    }
+  },
+  "notice": {
+    "action": "blocked",
+    "step": 3,
+    "why": "The report has no export action. Stop after selecting the region and request a working path."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 17,
+    "end": 21,
+    "text": "Choose Export.",
+    "frame": 425,
+    "pts": 17
+  },
+  "decisionMs": 1596,
+  "started": "2026-12-22T19:07:40.507Z",
+  "ended": "2026-12-22T19:07:42.103Z",
+  "hash": "5b5445a4a02fbad52893614de125b19ba622a0fc373b186814db5fef2d140e1d",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 928,
+    "output_tokens": 56,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\n  \"finding\": \"missing\",\n  \"step\": \"3\",\n  \"label\": \"\",\n  \"source\": \"image\",\n  \"reason\": \"The old report shows an Export button, but the new report does not.\"\n}",
+  "cost": 0.002416
+}

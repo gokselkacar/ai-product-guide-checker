@@ -1,0 +1,276 @@
+{
+  "name": "Guide Checker 02 \u00b7 Verify the edit",
+  "nodes": [
+    {
+      "id": "67d69822-c24a-438a-997e-05fb944e769a",
+      "name": "Continue local check",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "b1e4666c-d957-4b98-b579-62d9f82026a1",
+      "name": "Read the pending run ID",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        230,
+        0
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "http://127.0.0.1:7469/api/pending",
+        "options": {
+          "timeout": 100000
+        }
+      }
+    },
+    {
+      "id": "d9999bd8-ed54-4b16-a891-9c2f4a3eeaee",
+      "name": "Request a local draft",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:7469/api/propose",
+        "options": {
+          "timeout": 100000
+        },
+        "sendBody": true,
+        "contentType": "json",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "id",
+              "value": "={{ $json.id }}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "5c8ac81a-d61e-4daa-91cd-8c37ccffbc83",
+      "name": "Verify in a new browser",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        730,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:7469/api/verify",
+        "options": {
+          "timeout": 100000
+        },
+        "sendBody": true,
+        "contentType": "json",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "id",
+              "value": "={{ $json.id }}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b8fa5f44-89f8-4c07-ae54-2e39aa070509",
+      "name": "Verified wording?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        980,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "65ffed76-c3eb-4f11-aaf3-b72380800eeb",
+              "leftValue": "={{ $json.ready.toString() }}",
+              "rightValue": "true",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "0570e095-5785-4f2a-a275-f03b63c70532",
+      "name": "Wait for human review",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1240,
+        -140
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "5cf1e77f-9350-46c8-a7c5-79718306e1e3",
+      "name": "No edit needed?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1220,
+        120
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "b369c497-b1f0-47f0-ba7c-0db8babdf7b7",
+              "leftValue": "={{ $json.action }}",
+              "rightValue": "keep",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "2aec9a72-6356-4148-b028-504f9a506c0f",
+      "name": "Keep the guide",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1480,
+        50
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "a6218c2d-2b69-40d1-b4e4-f72326fd0649",
+      "name": "Send to investigation",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1480,
+        240
+      ],
+      "parameters": {}
+    }
+  ],
+  "connections": {
+    "Continue local check": {
+      "main": [
+        [
+          {
+            "node": "Read the pending run ID",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read the pending run ID": {
+      "main": [
+        [
+          {
+            "node": "Request a local draft",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Request a local draft": {
+      "main": [
+        [
+          {
+            "node": "Verify in a new browser",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Verify in a new browser": {
+      "main": [
+        [
+          {
+            "node": "Verified wording?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Verified wording?": {
+      "main": [
+        [
+          {
+            "node": "Wait for human review",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "No edit needed?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "No edit needed?": {
+      "main": [
+        [
+          {
+            "node": "Keep the guide",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Send to investigation",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": false
+  },
+  "id": "GuideReview00002",
+  "versionId": "cec3cbfe-a648-45c4-a2f5-c15207e6d3f5",
+  "tags": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "R29",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1571,
+    "input": 1372,
+    "output": 230,
+    "cost": 0.0002522,
+    "answer": {
+      "finding": "unsure",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The new report shows two export buttons, Get CSV and Save filtered CSV, so the replacement for Save report is ambiguous."
+    }
+  },
+  "notice": {
+    "action": "uncertain",
+    "step": 3,
+    "why": "The images alone do not settle the change."
+  },
+  "stale": null,
+  "cue": {
+    "step": 3,
+    "start": 17,
+    "end": 21,
+    "text": "Choose Save report.",
+    "frame": 425,
+    "pts": 17
+  },
+  "decisionMs": 1571,
+  "started": "2026-12-22T19:44:31.221Z",
+  "ended": "2026-12-22T19:44:32.792Z",
+  "hash": "7ef3f38257b55f89e90014107603743864bf6f7d410908ae9726752445d74cb3",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1372,
+    "output_tokens": 230,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 157
+    }
+  },
+  "content": "{\"finding\":\"unsure\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The new report shows two export buttons, Get CSV and Save filtered CSV, so the replacement for Save report is ambiguous.\"}",
+  "cost": 0.0002522
+}

@@ -1,0 +1,54 @@
+{
+  "id": "R17",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-6",
+    "digest": "hosted:claude-sonnet-5-6",
+    "ms": 1645,
+    "input": 1405,
+    "output": 120,
+    "cost": 0.00401,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Get sales data",
+      "source": "image",
+      "reason": "The top-right button text changed from \"Export\" to \"Get sales data\"."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Get sales data.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Export in the top right.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 1645,
+  "started": "2026-12-22T19:45:02.685Z",
+  "ended": "2026-12-22T19:45:04.331Z",
+  "hash": "9287a65769c2f9450119dc152550e623e94dfc3420a58dc47bf388f42f9627cb",
+  "model": "claude-sonnet-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1405,
+    "output_tokens": 120,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 59
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Get sales data\",\"source\":\"image\",\"reason\":\"The top-right button text changed from \\\"Export\\\" to \\\"Get sales data\\\".\"}",
+  "cost": 0.00401
+}

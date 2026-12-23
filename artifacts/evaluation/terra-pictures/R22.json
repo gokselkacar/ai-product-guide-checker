@@ -1,0 +1,53 @@
+{
+  "id": "R22",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "digest": "hosted:gpt-6.1-terra",
+    "ms": 1631,
+    "input": 911,
+    "output": 62,
+    "cost": 0.001221,
+    "answer": {
+      "finding": "missing",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The new report shows no export button."
+    }
+  },
+  "notice": {
+    "action": "blocked",
+    "step": 3,
+    "why": "The report has no export action. Stop after selecting the region and request a working path."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 18,
+    "end": 22,
+    "text": "Choose Export CSV.",
+    "frame": 450,
+    "pts": 18
+  },
+  "decisionMs": 1631,
+  "started": "2026-12-22T19:20:13.117Z",
+  "ended": "2026-12-22T19:20:14.748Z",
+  "hash": "b5873c3884fb8f3f2e9828367b703e1ee80edc9fdb9f636baa04138cbf617758",
+  "model": "gpt-6.1-terra",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 62,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "content": "{\"finding\":\"missing\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The new report shows no export button.\"}",
+  "cost": 0.001221
+}

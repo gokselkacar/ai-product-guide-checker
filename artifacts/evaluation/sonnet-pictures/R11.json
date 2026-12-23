@@ -1,0 +1,54 @@
+{
+  "id": "R11",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-6",
+    "digest": "hosted:claude-sonnet-5-6",
+    "ms": 1607,
+    "input": 1401,
+    "output": 137,
+    "cost": 0.004172,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Save CSV",
+      "source": "image",
+      "reason": "The export button's text changed from \"Export\" in the old report to \"Save CSV\" in the new report."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Save CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Export.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 1607,
+  "started": "2026-12-22T19:44:52.962Z",
+  "ended": "2026-12-22T19:44:54.570Z",
+  "hash": "732e25c0fc4bc15f421e12c2c00ad17466f6948612dc5d2eb8bcb5961dc5631e",
+  "model": "claude-sonnet-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1401,
+    "output_tokens": 137,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 69
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Save CSV\",\"source\":\"image\",\"reason\":\"The export button's text changed from \\\"Export\\\" in the old report to \\\"Save CSV\\\" in the new report.\"}",
+  "cost": 0.004172
+}

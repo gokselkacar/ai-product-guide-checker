@@ -1,0 +1,249 @@
+{
+  "stage": "finished",
+  "source": "manual",
+  "browser": "160.0.8195.19",
+  "id": "af45c84c9f2b07a292499165",
+  "key": "wrong",
+  "title": "Wrong file",
+  "time": "2026-12-22T18:20:39.959Z",
+  "build": "06b00b9b31ecd98b387e1d82bb3399284ca06cbb3d7ec750d9b14360a6348769",
+  "ms": 3657,
+  "guide": {
+    "name": "Export West sales",
+    "dates": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+    ],
+    "region": "West",
+    "period": "Dec 7 - 13, 2026",
+    "steps": [
+      "Open Reports and choose Weekly sales.",
+      "Set the region to West for Dec 7 - 13, 2026.",
+      "Choose Export.",
+      "Check that the file contains one daily total for each date, all for West."
+    ]
+  },
+  "previous": {
+    "controls": [
+      {
+        "label": "Export",
+        "accessible": "Export",
+        "box": {
+          "x": 1032.3125,
+          "y": 164,
+          "width": 221.6875,
+          "height": 82
+        }
+      }
+    ],
+    "originalMatched": true,
+    "clicked": "Export",
+    "file": {
+      "name": "sales.csv",
+      "bytes": 219,
+      "status": "passed",
+      "reason": "All 7 days match the West source orders.",
+      "issues": [],
+      "rows": [
+        {
+          "date": "2026-12-07",
+          "region": "West",
+          "orders": 12,
+          "cents": 46000
+        },
+        {
+          "date": "2026-12-08",
+          "region": "West",
+          "orders": 19,
+          "cents": 69000
+        },
+        {
+          "date": "2026-12-09",
+          "region": "West",
+          "orders": 14,
+          "cents": 54000
+        },
+        {
+          "date": "2026-12-10",
+          "region": "West",
+          "orders": 22,
+          "cents": 82000
+        },
+        {
+          "date": "2026-12-11",
+          "region": "West",
+          "orders": 15,
+          "cents": 60000
+        },
+        {
+          "date": "2026-12-12",
+          "region": "West",
+          "orders": 26,
+          "cents": 98000
+        },
+        {
+          "date": "2026-12-13",
+          "region": "West",
+          "orders": 20,
+          "cents": 73000
+        }
+      ]
+    }
+  },
+  "current": {
+    "controls": [
+      {
+        "label": "Export",
+        "accessible": "Export",
+        "box": {
+          "x": 1032.3125,
+          "y": 164,
+          "width": 221.6875,
+          "height": 82
+        }
+      }
+    ],
+    "originalMatched": true,
+    "clicked": "Export",
+    "file": {
+      "name": "sales.csv",
+      "bytes": 219,
+      "status": "failed",
+      "reason": "Row 4 · region should be West, found East.",
+      "issues": [
+        {
+          "row": 4,
+          "field": "region",
+          "expected": "West",
+          "actual": "East"
+        }
+      ],
+      "rows": [
+        {
+          "date": "2026-12-07",
+          "region": "West",
+          "orders": 12,
+          "cents": 46000
+        },
+        {
+          "date": "2026-12-08",
+          "region": "West",
+          "orders": 19,
+          "cents": 69000
+        },
+        {
+          "date": "2026-12-09",
+          "region": "West",
+          "orders": 14,
+          "cents": 54000
+        },
+        {
+          "date": "2026-12-10",
+          "region": "East",
+          "orders": 22,
+          "cents": 82000
+        },
+        {
+          "date": "2026-12-11",
+          "region": "West",
+          "orders": 15,
+          "cents": 60000
+        },
+        {
+          "date": "2026-12-12",
+          "region": "West",
+          "orders": 26,
+          "cents": 98000
+        },
+        {
+          "date": "2026-12-13",
+          "region": "West",
+          "orders": 20,
+          "cents": 73000
+        }
+      ]
+    }
+  },
+  "visual": {
+    "pixels": 0,
+    "fraction": 0,
+    "before": {
+      "x": 1032.3125,
+      "y": 164,
+      "width": 221.6875,
+      "height": 82
+    },
+    "after": {
+      "x": 1032.3125,
+      "y": 164,
+      "width": 221.6875,
+      "height": 82
+    },
+    "moved": false
+  },
+  "action": "defect",
+  "why": "Row 4 · region should be West, found East.",
+  "step": 4,
+  "model": {
+    "provider": "ollama",
+    "model": "qwen3.5:4b",
+    "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "ms": 1149,
+    "input": 844,
+    "output": 51,
+    "cost": 0,
+    "answer": {
+      "finding": "same",
+      "step": "3",
+      "label": "",
+      "source": "controls",
+      "reason": "The button text and position remain identical in both images."
+    }
+  },
+  "verification": {
+    "ok": false,
+    "attempted": false,
+    "detail": "The file failed. Wording cannot fix its contents."
+  },
+  "cues": [
+    {
+      "step": 1,
+      "start": 0,
+      "end": 8,
+      "text": "Open Reports and choose Weekly sales.",
+      "frame": 0,
+      "pts": 0
+    },
+    {
+      "step": 2,
+      "start": 8,
+      "end": 18,
+      "text": "Set the region to West for Dec 7 - 13, 2026.",
+      "frame": 200,
+      "pts": 8
+    },
+    {
+      "step": 3,
+      "start": 18,
+      "end": 22,
+      "text": "Choose Export.",
+      "frame": 450,
+      "pts": 18
+    },
+    {
+      "step": 4,
+      "start": 22,
+      "end": 30,
+      "text": "Check that the file contains one daily total for each date, all for West.",
+      "frame": 550,
+      "pts": 22
+    }
+  ],
+  "media": true,
+  "seal": "a08527b3eb7c45cfe528a62950497985be47374fa9f5bd42ab48e8ab717f19da"
+}

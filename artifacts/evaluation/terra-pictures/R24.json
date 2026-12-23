@@ -1,0 +1,54 @@
+{
+  "id": "R24",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "digest": "hosted:gpt-6.1-terra",
+    "ms": 1931,
+    "input": 911,
+    "output": 69,
+    "cost": 0.001256,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Download data",
+      "source": "image",
+      "reason": "The button text changed from “Get file” to “Download data”."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Download data.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Get file.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 1931,
+  "started": "2026-12-22T19:20:16.646Z",
+  "ended": "2026-12-22T19:20:18.576Z",
+  "hash": "b755726c16f6f350ba5851aca329deb0586a280e76baaa952ec243a5474b8c79",
+  "model": "gpt-6.1-terra",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 69,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 23
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Download data\",\"source\":\"image\",\"reason\":\"The button text changed from “Get file” to “Download data”.\"}",
+  "cost": 0.001256
+}

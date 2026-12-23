@@ -1,0 +1,54 @@
+{
+  "id": "R32",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "digest": "hosted:gpt-6-luna",
+    "ms": 1320,
+    "input": 911,
+    "output": 70,
+    "cost": 0.0001261,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Export report",
+      "source": "image",
+      "reason": "The button text changed from “Export CSV” to “Export report.”"
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Export report.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 18,
+    "end": 22,
+    "text": "Choose Export CSV.",
+    "frame": 450,
+    "pts": 18
+  },
+  "decisionMs": 1320,
+  "started": "2026-12-22T19:22:00.658Z",
+  "ended": "2026-12-22T19:22:01.978Z",
+  "hash": "73debf260e085eb2ec5672a8584244115e24a0b74d4d6cc08a096258e602ade6",
+  "model": "gpt-6-luna",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 70,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Export report\",\"source\":\"image\",\"reason\":\"The button text changed from “Export CSV” to “Export report.”\"}",
+  "cost": 0.0001261
+}

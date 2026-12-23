@@ -1,0 +1,54 @@
+{
+  "id": "R02",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "digest": "hosted:gpt-6.1-terra",
+    "ms": 2044,
+    "input": 910,
+    "output": 68,
+    "cost": 0.00125,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Save CSV file",
+      "source": "image",
+      "reason": "The button text changed from “Export” to “Save CSV file”."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Save CSV file.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Export.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 2045,
+  "started": "2026-12-22T19:18:46.997Z",
+  "ended": "2026-12-22T19:18:49.041Z",
+  "hash": "67046b71dc20b09eba45682442d6371bfe3bfaaf50b34dff2a23720bd6917e08",
+  "model": "gpt-6.1-terra",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 910,
+    "output_tokens": 68,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Save CSV file\",\"source\":\"image\",\"reason\":\"The button text changed from “Export” to “Save CSV file”.\"}",
+  "cost": 0.00125
+}

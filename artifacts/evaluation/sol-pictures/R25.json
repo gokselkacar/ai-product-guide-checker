@@ -1,0 +1,45 @@
+{
+  "id": "R25",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 1792,
+    "input": 929,
+    "output": 61,
+    "cost": 0.002468,
+    "answer": {
+      "finding": "moved",
+      "step": "3",
+      "label": "Export",
+      "source": "image",
+      "reason": "The Export button moved from the upper right to below the order count on the left."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1792,
+  "started": "2026-12-22T19:07:36.982Z",
+  "ended": "2026-12-22T19:07:38.774Z",
+  "hash": "43d82180640b98a12346edff97bfd82b9589991960198795456ad17a53741b33",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 929,
+    "output_tokens": 61,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\n  \"finding\": \"moved\",\n  \"step\": \"3\",\n  \"label\": \"Export\",\n  \"source\": \"image\",\n  \"reason\": \"The Export button moved from the upper right to below the order count on the left.\"\n}",
+  "cost": 0.002468
+}

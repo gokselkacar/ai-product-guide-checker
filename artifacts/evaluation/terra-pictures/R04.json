@@ -1,0 +1,45 @@
+{
+  "id": "R04",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "digest": "hosted:gpt-6.1-terra",
+    "ms": 1868,
+    "input": 911,
+    "output": 63,
+    "cost": 0.001226,
+    "answer": {
+      "finding": "same",
+      "step": "3",
+      "label": "Save report",
+      "source": "image",
+      "reason": "The button text, position, and colour are unchanged."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1868,
+  "started": "2026-12-22T19:19:00.311Z",
+  "ended": "2026-12-22T19:19:02.179Z",
+  "hash": "93babe6db4a2ea1f104a2e0517ab40566fbd2a75c1ee6e204ad6f8505410ec1d",
+  "model": "gpt-6.1-terra",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 63,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "content": "{\"finding\":\"same\",\"step\":\"3\",\"label\":\"Save report\",\"source\":\"image\",\"reason\":\"The button text, position, and colour are unchanged.\"}",
+  "cost": 0.001226
+}

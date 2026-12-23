@@ -1,0 +1,118 @@
+{
+  "name": "Guide Checker 01 \u00b7 Capture the release",
+  "nodes": [
+    {
+      "id": "a68bf1a2-68ea-4d63-b253-82a6644237f8",
+      "name": "Start local release",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "172370a4-e044-4687-ac11-e0e363166246",
+      "name": "Capture both releases",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:7469/api/capture",
+        "options": {
+          "timeout": 100000
+        },
+        "sendBody": true,
+        "contentType": "json",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "key",
+              "value": "={{ $json.body?.key || 'rename' }}"
+            },
+            {
+              "name": "request",
+              "value": "={{ $json.body?.request || 'example-' + $execution.id }}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "539f171d-12fd-4a21-8f8b-53a38ee15642",
+      "name": "Keep the run ID",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        570,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "6e0bba82-9930-4903-8dcc-71e24cf70194",
+      "name": "Receive local release",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        210
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "rillmark-release",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "webhookId": "4dd85238-d986-4421-8067-64ed4feb321d"
+    }
+  ],
+  "connections": {
+    "Start local release": {
+      "main": [
+        [
+          {
+            "node": "Capture both releases",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Receive local release": {
+      "main": [
+        [
+          {
+            "node": "Capture both releases",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Capture both releases": {
+      "main": [
+        [
+          {
+            "node": "Keep the run ID",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": false
+  },
+  "id": "GuideCapture0001",
+  "versionId": "4e02d8b9-3e6c-4c87-99c4-a68d9a601362",
+  "tags": []
+}

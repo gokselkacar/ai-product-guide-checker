@@ -1,0 +1,45 @@
+{
+  "id": "R19",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "digest": "hosted:gpt-6.1-terra",
+    "ms": 1739,
+    "input": 910,
+    "output": 60,
+    "cost": 0.00121,
+    "answer": {
+      "finding": "style",
+      "step": "3",
+      "label": "Export",
+      "source": "image",
+      "reason": "The Export button changed from purple to teal."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1739,
+  "started": "2026-12-22T19:20:06.091Z",
+  "ended": "2026-12-22T19:20:07.829Z",
+  "hash": "59ea6ba38c48d4cbd8dd4a811d19f489be6d8eeef414b5f473a22020f4e0904e",
+  "model": "gpt-6.1-terra",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 910,
+    "output_tokens": 60,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "content": "{\"finding\":\"style\",\"step\":\"3\",\"label\":\"Export\",\"source\":\"image\",\"reason\":\"The Export button changed from purple to teal.\"}",
+  "cost": 0.00121
+}

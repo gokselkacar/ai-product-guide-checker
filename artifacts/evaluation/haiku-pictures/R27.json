@@ -1,0 +1,53 @@
+{
+  "id": "R27",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1678,
+    "input": 1368,
+    "output": 209,
+    "cost": 0.0002413,
+    "answer": {
+      "finding": "missing",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The old report shows a purple Export button at top right, but the new report has no Export button or equivalent control in that area."
+    }
+  },
+  "notice": {
+    "action": "blocked",
+    "step": 3,
+    "why": "The report has no export action. Stop after selecting the region and request a working path."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 17,
+    "end": 21,
+    "text": "Choose Export.",
+    "frame": 425,
+    "pts": 17
+  },
+  "decisionMs": 1678,
+  "started": "2026-12-22T19:44:27.836Z",
+  "ended": "2026-12-22T19:44:29.515Z",
+  "hash": "edfa273d533a45cb368a28a2db4a22f12a4e9662373a02302848c5db1e44eba9",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1368,
+    "output_tokens": 209,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 145
+    }
+  },
+  "content": "{\"finding\":\"missing\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The old report shows a purple Export button at top right, but the new report has no Export button or equivalent control in that area.\"}",
+  "cost": 0.0002413
+}

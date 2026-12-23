@@ -1,0 +1,54 @@
+{
+  "id": "R14",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1495,
+    "input": 1375,
+    "output": 200,
+    "cost": 0.0002375,
+    "answer": {
+      "finding": "moved",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The button text is still Export CSV, but it moved from the top right to the left side below the region and date filters."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Export CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Export CSV in the top right.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 1495,
+  "started": "2026-12-22T19:42:49.987Z",
+  "ended": "2026-12-22T19:42:51.482Z",
+  "hash": "3fc3ee36b84f29a63d7328efddd09269fbf18d24faa71449d3e68f39d72f8feb",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1375,
+    "output_tokens": 200,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 134
+    }
+  },
+  "content": "{\"finding\":\"moved\",\"step\":\"3\",\"label\":\"Export CSV\",\"source\":\"image\",\"reason\":\"The button text is still Export CSV, but it moved from the top right to the left side below the region and date filters.\"}",
+  "cost": 0.0002375
+}

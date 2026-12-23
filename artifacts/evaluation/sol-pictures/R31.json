@@ -1,0 +1,45 @@
+{
+  "id": "R31",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 1650,
+    "input": 930,
+    "output": 46,
+    "cost": 0.00232,
+    "answer": {
+      "finding": "same",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The Export CSV button has the same text, position, and colour in both images."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1650,
+  "started": "2026-12-22T19:07:50.017Z",
+  "ended": "2026-12-22T19:07:51.667Z",
+  "hash": "520b6eeb4d0615b580c3b55c294572aa4529a52b5acff2f4660b72bac3ef628f",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 930,
+    "output_tokens": 46,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\"finding\":\"same\",\"step\":\"3\",\"label\":\"Export CSV\",\"source\":\"image\",\"reason\":\"The Export CSV button has the same text, position, and colour in both images.\"}",
+  "cost": 0.00232
+}

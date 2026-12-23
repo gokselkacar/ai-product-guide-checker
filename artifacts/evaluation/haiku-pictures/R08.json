@@ -1,0 +1,45 @@
+{
+  "id": "R08",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1427,
+    "input": 1368,
+    "output": 175,
+    "cost": 0.0002243,
+    "answer": {
+      "finding": "same",
+      "step": "3",
+      "label": "Export",
+      "source": "image",
+      "reason": "The old and new screenshots both show an Export button with the same text, position, and purple colour at the top right."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1427,
+  "started": "2026-12-22T19:42:41.203Z",
+  "ended": "2026-12-22T19:42:42.630Z",
+  "hash": "007ff6ab82d895cdd88210e81f9dad39f5119a86e51c22065eead2d6ec2ef3b3",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1368,
+    "output_tokens": 175,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 113
+    }
+  },
+  "content": "{\"finding\":\"same\",\"step\":\"3\",\"label\":\"Export\",\"source\":\"image\",\"reason\":\"The old and new screenshots both show an Export button with the same text, position, and purple colour at the top right.\"}",
+  "cost": 0.0002243
+}

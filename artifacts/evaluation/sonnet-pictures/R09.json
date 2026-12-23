@@ -1,0 +1,45 @@
+{
+  "id": "R09",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-6",
+    "digest": "hosted:claude-sonnet-5-6",
+    "ms": 1199,
+    "input": 1409,
+    "output": 85,
+    "cost": 0.003668,
+    "answer": {
+      "finding": "same",
+      "step": "3",
+      "label": "Get file",
+      "source": "image",
+      "reason": "The Get file button has the same text, position and colour in the old and new report images."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1199,
+  "started": "2026-12-22T19:44:50.393Z",
+  "ended": "2026-12-22T19:44:51.592Z",
+  "hash": "5c0e7d97fb3d256bbbe628f4b684db2a10ab6f1693b64da5cfe2f13f670765d5",
+  "model": "claude-sonnet-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1409,
+    "output_tokens": 85,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 31
+    }
+  },
+  "content": "{\"finding\":\"same\",\"step\":\"3\",\"label\":\"Get file\",\"source\":\"image\",\"reason\":\"The Get file button has the same text, position and colour in the old and new report images.\"}",
+  "cost": 0.003668
+}

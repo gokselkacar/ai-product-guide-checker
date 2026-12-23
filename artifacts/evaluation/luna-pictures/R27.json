@@ -1,0 +1,53 @@
+{
+  "id": "R27",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "digest": "hosted:gpt-6-luna",
+    "ms": 2290,
+    "input": 910,
+    "output": 92,
+    "cost": 0.000137,
+    "answer": {
+      "finding": "missing",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The old report has an Export button, but the new report does not."
+    }
+  },
+  "notice": {
+    "action": "blocked",
+    "step": 3,
+    "why": "The report has no export action. Stop after selecting the region and request a working path."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 17,
+    "end": 21,
+    "text": "Choose Export.",
+    "frame": 425,
+    "pts": 17
+  },
+  "decisionMs": 2290,
+  "started": "2026-12-22T19:21:52.922Z",
+  "ended": "2026-12-22T19:21:55.212Z",
+  "hash": "86e177ece5ab3879044348eca2b0448b95e7dfc587372057359a235988c2e408",
+  "model": "gpt-6-luna",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 910,
+    "output_tokens": 92,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 49
+    }
+  },
+  "content": "{\"finding\":\"missing\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The old report has an Export button, but the new report does not.\"}",
+  "cost": 0.000137
+}

@@ -1,0 +1,54 @@
+{
+  "id": "R14",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 1764,
+    "input": 933,
+    "output": 61,
+    "cost": 0.002476,
+    "answer": {
+      "finding": "moved",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The button moved from the top right to below the order count on the left."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Export CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Export CSV in the top right.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 1764,
+  "started": "2026-12-22T19:07:16.510Z",
+  "ended": "2026-12-22T19:07:18.275Z",
+  "hash": "26d8d3a112093ff9e82600aced9a8edb069082f776be73cb52512ffdb9f0330b",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 933,
+    "output_tokens": 61,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\n  \"finding\": \"moved\",\n  \"step\": \"3\",\n  \"label\": \"Export CSV\",\n  \"source\": \"image\",\n  \"reason\": \"The button moved from the top right to below the order count on the left.\"\n}",
+  "cost": 0.002476
+}

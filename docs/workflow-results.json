@@ -1,0 +1,66 @@
+{
+  "n8n": "2.49.9",
+  "mode": "manual CLI",
+  "runs": [
+    {
+      "case": "rename",
+      "id": "013d3825651549d82b05ba6f",
+      "started": "2026-12-22T18:22:40.205Z",
+      "model": "qwen3.5:4b",
+      "capture": "Keep the run ID",
+      "review": "Wait for human review",
+      "action": "revise",
+      "attempted": true,
+      "passed": true,
+      "decision": null
+    },
+    {
+      "case": "wrong",
+      "id": "d1afde067ce23b929939af94",
+      "started": "2026-12-22T18:23:13.487Z",
+      "model": "qwen3.5:4b",
+      "capture": "Keep the run ID",
+      "review": "Send to investigation",
+      "action": "defect",
+      "attempted": false,
+      "passed": null,
+      "decision": null
+    },
+    {
+      "case": "missing",
+      "id": "d684281386c78a0687f3eabf",
+      "started": "2026-12-22T18:23:25.509Z",
+      "model": "qwen3.5:4b",
+      "capture": "Keep the run ID",
+      "review": "Send to investigation",
+      "action": "blocked",
+      "attempted": false,
+      "passed": null,
+      "decision": null
+    },
+    {
+      "case": "colour",
+      "id": "520f2a8c83df89ff1970e361",
+      "started": "2026-12-22T18:22:53.027Z",
+      "model": "qwen3.5:4b",
+      "capture": "Keep the run ID",
+      "review": "Keep the guide",
+      "action": "keep",
+      "attempted": false,
+      "passed": null,
+      "decision": null
+    },
+    {
+      "case": "control",
+      "id": "764d280cd69b5f1bdeffd024",
+      "started": "2026-12-22T18:23:36.618Z",
+      "model": "qwen3.5:4b",
+      "capture": "Keep the run ID",
+      "review": "Keep the guide",
+      "action": "keep",
+      "attempted": false,
+      "passed": null,
+      "decision": null
+    }
+  ]
+}

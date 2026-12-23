@@ -1,0 +1,176 @@
+{
+  "generated": "2026-12-22T17:48:25.660Z",
+  "promptVersion": "export-en-4",
+  "results": [
+    {
+      "key": "rename",
+      "provider": "ollama",
+      "model": "qwen3-vl:4b-instruct",
+      "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+      "ms": 4423,
+      "input": 2508,
+      "output": 40,
+      "cost": 0,
+      "answer": {
+        "finding": "rename",
+        "step": "3",
+        "label": "Download CSV",
+        "source": "controls",
+        "reason": "The button text changed from 'Export' to 'Download CSV'."
+      }
+    },
+    {
+      "key": "rename",
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "ms": 2412,
+      "input": 844,
+      "output": 58,
+      "cost": 0,
+      "answer": {
+        "finding": "rename",
+        "step": "3",
+        "label": "Download CSV",
+        "source": "controls",
+        "reason": "The button text changed from 'Export' to 'Download CSV'. "
+      }
+    },
+    {
+      "key": "wrong",
+      "provider": "ollama",
+      "model": "qwen3-vl:4b-instruct",
+      "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+      "ms": 1049,
+      "input": 2508,
+      "output": 41,
+      "cost": 0,
+      "answer": {
+        "finding": "same",
+        "step": "3",
+        "label": "Export",
+        "source": "controls",
+        "reason": "The Export button text and position remain unchanged between the old and new report images."
+      }
+    },
+    {
+      "key": "wrong",
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "ms": 1409,
+      "input": 844,
+      "output": 54,
+      "cost": 0,
+      "answer": {
+        "finding": "same",
+        "step": "3",
+        "label": "",
+        "source": "controls",
+        "reason": "The button text remains 'Export' in both images with no change."
+      }
+    },
+    {
+      "key": "colour",
+      "provider": "ollama",
+      "model": "qwen3-vl:4b-instruct",
+      "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+      "ms": 956,
+      "input": 2506,
+      "output": 42,
+      "cost": 0,
+      "answer": {
+        "finding": "rename",
+        "step": "3",
+        "label": "Export",
+        "source": "controls",
+        "reason": "The button text remains 'Export' but the button color changed from purple to green."
+      }
+    },
+    {
+      "key": "colour",
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "ms": 2404,
+      "input": 842,
+      "output": 53,
+      "cost": 0,
+      "answer": {
+        "finding": "style",
+        "step": "3",
+        "label": "",
+        "source": "controls",
+        "reason": "The button text and position remained unchanged, but its color changed from purple to green."
+      }
+    },
+    {
+      "key": "missing",
+      "provider": "ollama",
+      "model": "qwen3-vl:4b-instruct",
+      "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+      "ms": 901,
+      "input": 2439,
+      "output": 39,
+      "cost": 0,
+      "answer": {
+        "finding": "missing",
+        "step": "3",
+        "label": "",
+        "source": "image",
+        "reason": "The export button is absent in the new image, indicating it has been removed."
+      }
+    },
+    {
+      "key": "missing",
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "ms": 1254,
+      "input": 775,
+      "output": 48,
+      "cost": 0,
+      "answer": {
+        "finding": "missing",
+        "step": "3",
+        "label": "",
+        "source": "controls",
+        "reason": "The export button is missing in the new report image."
+      }
+    },
+    {
+      "key": "control",
+      "provider": "ollama",
+      "model": "qwen3-vl:4b-instruct",
+      "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+      "ms": 972,
+      "input": 2506,
+      "output": 41,
+      "cost": 0,
+      "answer": {
+        "finding": "same",
+        "step": "3",
+        "label": "Export",
+        "source": "controls",
+        "reason": "The Export button text and position remain unchanged between the old and new report images."
+      }
+    },
+    {
+      "key": "control",
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+      "ms": 1266,
+      "input": 842,
+      "output": 49,
+      "cost": 0,
+      "answer": {
+        "finding": "same",
+        "step": "3",
+        "label": "",
+        "source": "controls",
+        "reason": "The button text and position remain identical in both images."
+      }
+    }
+  ]
+}

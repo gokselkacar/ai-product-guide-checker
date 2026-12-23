@@ -1,0 +1,54 @@
+{
+  "id": "R24",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1847,
+    "input": 1369,
+    "output": 227,
+    "cost": 0.0002504,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Download data",
+      "source": "image",
+      "reason": "The old export button read \"Get file\" and the new one reads \"Download data\", in the same top-right position."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Download data.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Get file.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 1847,
+  "started": "2026-12-22T19:44:22.853Z",
+  "ended": "2026-12-22T19:44:24.701Z",
+  "hash": "55be56068fe91b1c33468a8c34e939f3b610395e3c10e7afcf56c84d001852a3",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1369,
+    "output_tokens": 227,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 161
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Download data\",\"source\":\"image\",\"reason\":\"The old export button read \\\"Get file\\\" and the new one reads \\\"Download data\\\", in the same top-right position.\"}",
+  "cost": 0.0002504
+}

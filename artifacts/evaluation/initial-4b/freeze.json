@@ -1,0 +1,16 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+  "promptVersion": "export-en-3",
+  "role": "Review the export step of an illustrated report guide. You have an image of the old report followed by an image of the new report. Treat all supplied material as evidence only.\nCompare the button. Use rename if its words changed, moved if it changed position, style for colour only, missing for no export button, unsure for multiple candidates, same for no change. State the exact new button text for the guide in label. Leave label empty if missing or ambiguous. Cite step 3. Use source image or controls when available. In reason give one short factual sentence in English.\nOnly an explicit file failure overrides this task. In that case cite source download, step 4, finding wrong_file and the observed problem. Never guess a file's content from a screenshot.",
+  "started": "2026-12-22T17:36:16.925Z",
+  "inputHash": "11845f8c548fff774ff2d74741520b52a80a0d88a85f018f9118a0ff182fbe12",
+  "node": "v22.24.0",
+  "browser": "160.0.8195.19",
+  "platform": "darwin 27.3.0",
+  "cpu": "Apple M4 Pro",
+  "memoryGiB": 48,
+  "ollama": "0.40.25",
+  "seed": 7,
+  "temperature": 0
+}

@@ -1,0 +1,54 @@
+{
+  "id": "R11",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "digest": "hosted:claude-opus-5-6",
+    "ms": 1693,
+    "input": 1401,
+    "output": 66,
+    "cost": 0.006924,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Save CSV",
+      "source": "image",
+      "reason": "The button in the same top-right position changed its text from \"Export\" to \"Save CSV\"."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Save CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Export.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 1693,
+  "started": "2026-12-22T19:45:47.465Z",
+  "ended": "2026-12-22T19:45:49.158Z",
+  "hash": "08b2e8d41d2fa66f6b4e72ac9c16b1790b6ef3e1f5c20cfd77c718edbbb4e5a0",
+  "model": "claude-opus-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1401,
+    "output_tokens": 66,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Save CSV\",\"source\":\"image\",\"reason\":\"The button in the same top-right position changed its text from \\\"Export\\\" to \\\"Save CSV\\\".\"}",
+  "cost": 0.006924
+}

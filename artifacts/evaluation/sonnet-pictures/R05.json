@@ -1,0 +1,54 @@
+{
+  "id": "R05",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-6",
+    "digest": "hosted:claude-sonnet-5-6",
+    "ms": 1376,
+    "input": 1406,
+    "output": 120,
+    "cost": 0.004012,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Download weekly CSV",
+      "source": "image",
+      "reason": "The top-right export button's text changed from \"Get file\" to \"Download weekly CSV\"."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Download weekly CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 17,
+    "end": 21,
+    "text": "Choose Get file in the top right.",
+    "frame": 425,
+    "pts": 17
+  },
+  "decisionMs": 1376,
+  "started": "2026-12-22T19:44:44.001Z",
+  "ended": "2026-12-22T19:44:45.377Z",
+  "hash": "94ce416e6be7952e96d5f8d59bb658ed9007723027a6c724a514402816e90b20",
+  "model": "claude-sonnet-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1406,
+    "output_tokens": 120,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 50
+    }
+  },
+  "content": "{\"finding\":\"rename\",\"step\":\"3\",\"label\":\"Download weekly CSV\",\"source\":\"image\",\"reason\":\"The top-right export button's text changed from \\\"Get file\\\" to \\\"Download weekly CSV\\\".\"}",
+  "cost": 0.004012
+}

@@ -1,0 +1,45 @@
+{
+  "id": "R09",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1335,
+    "input": 1376,
+    "output": 182,
+    "cost": 0.0002286,
+    "answer": {
+      "finding": "same",
+      "step": "3",
+      "label": "Get file",
+      "source": "image",
+      "reason": "Both the old and new screenshots show the same 'Get file' button in the same top-right position and colour."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1335,
+  "started": "2026-12-22T19:42:42.631Z",
+  "ended": "2026-12-22T19:42:43.966Z",
+  "hash": "8339865dda1cdcca95b67255ff29ea715874f90e07a26bf8de7e41ecfab1a6c6",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1376,
+    "output_tokens": 182,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 119
+    }
+  },
+  "content": "{\"finding\":\"same\",\"step\":\"3\",\"label\":\"Get file\",\"source\":\"image\",\"reason\":\"Both the old and new screenshots show the same 'Get file' button in the same top-right position and colour.\"}",
+  "cost": 0.0002286
+}

@@ -1,0 +1,45 @@
+{
+  "id": "R30",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "digest": "hosted:gpt-6-luna",
+    "ms": 1380,
+    "input": 911,
+    "output": 84,
+    "cost": 0.0001331,
+    "answer": {
+      "finding": "style",
+      "step": "3",
+      "label": "Get file",
+      "source": "image",
+      "reason": "The “Get file” button changed from purple to teal."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1380,
+  "started": "2026-12-22T19:21:57.972Z",
+  "ended": "2026-12-22T19:21:59.352Z",
+  "hash": "54d7b56a57d165808974fc93d9008a71a28adea801586073b06e5c953c4dfacf",
+  "model": "gpt-6-luna",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 84,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 41
+    }
+  },
+  "content": "{\"finding\":\"style\",\"step\":\"3\",\"label\":\"Get file\",\"source\":\"image\",\"reason\":\"The “Get file” button changed from purple to teal.\"}",
+  "cost": 0.0001331
+}

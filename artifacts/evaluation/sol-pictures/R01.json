@@ -1,0 +1,45 @@
+{
+  "id": "R01",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 2644,
+    "input": 929,
+    "output": 44,
+    "cost": 0.002298,
+    "answer": {
+      "finding": "style",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The button changed from purple to teal, with its text and position unchanged."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 2644,
+  "started": "2026-12-22T19:06:47.540Z",
+  "ended": "2026-12-22T19:06:50.185Z",
+  "hash": "aeafd4e2a7fddd78222249ac89860ab2261900e44fe2915576cae318f1d47cdd",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 929,
+    "output_tokens": 44,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\"finding\":\"style\",\"step\":\"3\",\"label\":\"Export CSV\",\"source\":\"image\",\"reason\":\"The button changed from purple to teal, with its text and position unchanged.\"}",
+  "cost": 0.002298
+}

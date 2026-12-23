@@ -1,0 +1,54 @@
+{
+  "id": "R14",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "digest": "hosted:gpt-6-luna",
+    "ms": 2629,
+    "input": 915,
+    "output": 90,
+    "cost": 0.0001365,
+    "answer": {
+      "finding": "moved",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The Export CSV button moved from the top right to below the sales total."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Export CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Export CSV in the top right.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 2629,
+  "started": "2026-12-22T19:21:30.500Z",
+  "ended": "2026-12-22T19:21:33.129Z",
+  "hash": "1c39730c7ffd20041be7a7ef0800d4a6b2026efeee1a526dbeb110a510bdc640",
+  "model": "gpt-6-luna",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 915,
+    "output_tokens": 90,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 43
+    }
+  },
+  "content": "{\"finding\":\"moved\",\"step\":\"3\",\"label\":\"Export CSV\",\"source\":\"image\",\"reason\":\"The Export CSV button moved from the top right to below the sales total.\"}",
+  "cost": 0.0001365
+}

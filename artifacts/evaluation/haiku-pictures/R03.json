@@ -1,0 +1,53 @@
+{
+  "id": "R03",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 2880,
+    "input": 1369,
+    "output": 521,
+    "cost": 0.00039739999999999996,
+    "answer": {
+      "finding": "unsure",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The new report shows two export buttons, Get CSV and Save filtered CSV, so the old Get file button has no single match."
+    }
+  },
+  "notice": {
+    "action": "uncertain",
+    "step": 3,
+    "why": "The images alone do not settle the change."
+  },
+  "stale": null,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Get file.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 2880,
+  "started": "2026-12-22T19:42:32.676Z",
+  "ended": "2026-12-22T19:42:35.557Z",
+  "hash": "afa182cc51d4777e3ec26b9dc9bc9aec67e007418dcd58b16893e2ac9ec3e4b6",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1369,
+    "output_tokens": 521,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 452
+    }
+  },
+  "content": "{\"finding\":\"unsure\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The new report shows two export buttons, Get CSV and Save filtered CSV, so the old Get file button has no single match.\"}",
+  "cost": 0.00039739999999999996
+}

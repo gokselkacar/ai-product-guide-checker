@@ -1,0 +1,42 @@
+import { makeRelease, type Variant } from '../demo/fixtures.ts'
+
+// Authoring data for a separate fixture server. Only opaque URLs, an article,
+// and source orders cross the boundary into the checker.
+const scenarios: [string, Variant, number, string?, boolean?][] = [
+  ['C01', 'moved', 23, undefined, true],
+  ['C02', 'misfile', 5],
+  ['C03', 'label', 18, 'Download report'],
+  ['C04', 'ambiguous', 31],
+  ['C05', 'original', 16],
+  ['C06', 'colour', 25],
+  ['C07', 'missing', 2],
+  ['C08', 'mixed', 27, 'Save a copy'],
+  ['C09', 'mixed', 10, 'Download sales'],
+  ['C10', 'missing', 9],
+  ['C11', 'colour', 14, undefined, true],
+  ['C12', 'label', 1, 'Download CSV'],
+  ['C13', 'moved', 20],
+  ['C14', 'original', 29],
+  ['C15', 'ambiguous', 6, undefined, true],
+  ['C16', 'misfile', 12],
+  ['C17', 'missing', 17],
+  ['C18', 'label', 22, 'Save as CSV'],
+  ['C19', 'original', 3, undefined, true],
+  ['C20', 'ambiguous', 24],
+  ['C21', 'misfile', 21, undefined, true],
+  ['C22', 'mixed', 4, 'Get CSV'],
+  ['C23', 'colour', 7],
+  ['C24', 'moved', 26, undefined, true],
+  ['C25', 'colour', 32],
+  ['C26', 'misfile', 30],
+  ['C27', 'ambiguous', 13],
+  ['C28', 'mixed', 15, 'Export data'],
+  ['C29', 'original', 11],
+  ['C30', 'moved', 8],
+  ['C31', 'missing', 28, undefined, true],
+  ['C32', 'label', 19, 'Export CSV', true],
+]
+export const catalog = scenarios.map(([id, variant, seed, label, position]) => ({
+  id,
+  data: makeRelease(variant, seed, label, position),
+}))

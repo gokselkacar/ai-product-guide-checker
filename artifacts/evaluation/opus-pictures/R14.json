@@ -1,0 +1,54 @@
+{
+  "id": "R14",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-opus-5-6",
+    "digest": "hosted:claude-opus-5-6",
+    "ms": 1805,
+    "input": 1408,
+    "output": 67,
+    "cost": 0.006972,
+    "answer": {
+      "finding": "moved",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The Export CSV button moved from the top right to the lower left, below the order count, with its text unchanged."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Export CSV.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 16,
+    "end": 20,
+    "text": "Choose Export CSV in the top right.",
+    "frame": 400,
+    "pts": 16
+  },
+  "decisionMs": 1805,
+  "started": "2026-12-22T19:45:52.460Z",
+  "ended": "2026-12-22T19:45:54.265Z",
+  "hash": "182daa8a02eeadbd1db99e5085b5e5e76e9b71f8a16bc3c916e565ef1c20aaaa",
+  "model": "claude-opus-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1408,
+    "output_tokens": 67,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\"finding\":\"moved\",\"step\":\"3\",\"label\":\"Export CSV\",\"source\":\"image\",\"reason\":\"The Export CSV button moved from the top right to the lower left, below the order count, with its text unchanged.\"}",
+  "cost": 0.006972
+}

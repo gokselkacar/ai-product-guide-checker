@@ -1,0 +1,53 @@
+{
+  "id": "R16",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-6",
+    "digest": "hosted:claude-sonnet-5-6",
+    "ms": 2268,
+    "input": 1406,
+    "output": 271,
+    "cost": 0.005522,
+    "answer": {
+      "finding": "unsure",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The new report shows two possible export buttons, \"Get CSV\" and \"Save filtered CSV\", in place of the single \"Get file\" button."
+    }
+  },
+  "notice": {
+    "action": "uncertain",
+    "step": 3,
+    "why": "The images alone do not settle the change."
+  },
+  "stale": null,
+  "cue": {
+    "step": 3,
+    "start": 18,
+    "end": 22,
+    "text": "Choose Get file in the top right.",
+    "frame": 450,
+    "pts": 18
+  },
+  "decisionMs": 2268,
+  "started": "2026-12-22T19:45:00.416Z",
+  "ended": "2026-12-22T19:45:02.684Z",
+  "hash": "455aac52602013711a81da07742759ad11e235cee9a01d346fd0f2a595f37532",
+  "model": "claude-sonnet-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1406,
+    "output_tokens": 271,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 191
+    }
+  },
+  "content": "{\"finding\":\"unsure\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The new report shows two possible export buttons, \\\"Get CSV\\\" and \\\"Save filtered CSV\\\", in place of the single \\\"Get file\\\" button.\"}",
+  "cost": 0.005522
+}

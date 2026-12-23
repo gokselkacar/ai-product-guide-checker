@@ -1,0 +1,45 @@
+{
+  "id": "R01",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.1-terra",
+    "digest": "hosted:gpt-6.1-terra",
+    "ms": 10556,
+    "input": 911,
+    "output": 75,
+    "cost": 0.001286,
+    "answer": {
+      "finding": "style",
+      "step": "3",
+      "label": "Export CSV",
+      "source": "image",
+      "reason": "The button changed from purple to green."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 10556,
+  "started": "2026-12-22T19:18:36.439Z",
+  "ended": "2026-12-22T19:18:46.996Z",
+  "hash": "15bc0033c5e352eacd7ec237454305aac1dee9f984b6779a6d93927c8bd61f41",
+  "model": "gpt-6.1-terra",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 75,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 36
+    }
+  },
+  "content": "{\"finding\":\"style\",\"step\":\"3\",\"label\":\"Export CSV\",\"source\":\"image\",\"reason\":\"The button changed from purple to green.\"}",
+  "cost": 0.001286
+}

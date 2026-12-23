@@ -1,0 +1,53 @@
+{
+  "id": "R07",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1231,
+    "input": 1373,
+    "output": 143,
+    "cost": 0.0002088,
+    "answer": {
+      "finding": "missing",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The old report shows a Save report button in the top right, but the new report has no export button in that position or anywhere else visible."
+    }
+  },
+  "notice": {
+    "action": "blocked",
+    "step": 3,
+    "why": "The report has no export action. Stop after selecting the region and request a working path."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Save report in the top right.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 1231,
+  "started": "2026-12-22T19:42:39.971Z",
+  "ended": "2026-12-22T19:42:41.203Z",
+  "hash": "06b125e6e61df40fd17a8088947d1042c01782d2e308dd26797d4467888708d4",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1373,
+    "output_tokens": 143,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 78
+    }
+  },
+  "content": "{\"finding\":\"missing\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The old report shows a Save report button in the top right, but the new report has no export button in that position or anywhere else visible.\"}",
+  "cost": 0.0002088
+}

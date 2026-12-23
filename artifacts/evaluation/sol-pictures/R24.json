@@ -1,0 +1,54 @@
+{
+  "id": "R24",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 1659,
+    "input": 929,
+    "output": 60,
+    "cost": 0.002458,
+    "answer": {
+      "finding": "rename",
+      "step": "3",
+      "label": "Download data",
+      "source": "image",
+      "reason": "The export button text changed from “Get file” to “Download data”."
+    }
+  },
+  "notice": {
+    "action": "revise",
+    "step": 3,
+    "proposal": "Choose Download data.",
+    "why": "The sentence no longer points to the visible action. Check the proposed wording in a fresh browser."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Get file.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 1659,
+  "started": "2026-12-22T19:07:35.323Z",
+  "ended": "2026-12-22T19:07:36.981Z",
+  "hash": "c7421ca35b30ebb43995503a91a55419e0439a342c32e2ac8c1b9657a4bfc543",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 929,
+    "output_tokens": 60,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\n  \"finding\": \"rename\",\n  \"step\": \"3\",\n  \"label\": \"Download data\",\n  \"source\": \"image\",\n  \"reason\": \"The export button text changed from “Get file” to “Download data”.\"\n}",
+  "cost": 0.002458
+}

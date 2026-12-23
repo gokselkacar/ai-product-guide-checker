@@ -1,0 +1,297 @@
+{
+  "names": [
+    "indexed-4b",
+    "indexed-vl"
+  ],
+  "generated": "2026-12-22T18:15:13.776Z",
+  "inputHash": "925cc4e48c8b5badf7c7dc1c909ccc03bed0492b0d715480ccc61105c318085b",
+  "pairs": 32,
+  "drift": [
+    {
+      "id": "R02",
+      "pixels": 1,
+      "max": 1,
+      "hashes": [
+        "1e82b4c381393fe9be78020938fe460d535137e56f18897bee2328d6a44b552c",
+        "c66225c0aa2c452ae497fb0528e17c894ac45d4bb7e6e67456df414427dce211"
+      ],
+      "results": [
+        {
+          "model": "qwen3.5:4b",
+          "method": "pictures",
+          "action": "revise",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b",
+            "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+            "ms": 1572,
+            "input": 719,
+            "output": 63,
+            "cost": 0,
+            "answer": {
+              "finding": "rename",
+              "step": "3",
+              "label": "Save CSV file",
+              "source": "image",
+              "reason": "The button text changed from 'Export' to 'Save CSV file'. The style and position remained the same."
+            }
+          }
+        },
+        {
+          "model": "qwen3.5:4b",
+          "method": "controls",
+          "action": "revise",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b",
+            "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+            "ms": 1453,
+            "input": 826,
+            "output": 59,
+            "cost": 0,
+            "answer": {
+              "finding": "rename",
+              "step": "3",
+              "label": "Save CSV file",
+              "source": "controls",
+              "reason": "The button text changed from 'Export' to 'Save CSV file'."
+            }
+          }
+        },
+        {
+          "model": "qwen3.5:4b",
+          "method": "replay",
+          "action": "revise",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b",
+            "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+            "ms": 1498,
+            "input": 851,
+            "output": 58,
+            "cost": 0,
+            "answer": {
+              "finding": "rename",
+              "step": "3",
+              "label": "Save CSV file",
+              "source": "controls",
+              "reason": "The button text changed from 'Export' to 'Save CSV file'."
+            }
+          }
+        },
+        {
+          "model": "qwen3-vl:4b-instruct",
+          "method": "pictures",
+          "action": "revise",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3-vl:4b-instruct",
+            "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "ms": 6740,
+            "input": 2383,
+            "output": 42,
+            "cost": 0,
+            "answer": {
+              "finding": "rename",
+              "step": "3",
+              "label": "Save CSV file",
+              "source": "image",
+              "reason": "The button text changed from 'Export' to 'Save CSV file'."
+            }
+          }
+        },
+        {
+          "model": "qwen3-vl:4b-instruct",
+          "method": "controls",
+          "action": "revise",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3-vl:4b-instruct",
+            "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "ms": 1138,
+            "input": 2490,
+            "output": 42,
+            "cost": 0,
+            "answer": {
+              "finding": "rename",
+              "step": "3",
+              "label": "Save CSV file",
+              "source": "controls",
+              "reason": "The button text changed from 'Export' to 'Save CSV file'."
+            }
+          }
+        },
+        {
+          "model": "qwen3-vl:4b-instruct",
+          "method": "replay",
+          "action": "revise",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3-vl:4b-instruct",
+            "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "ms": 945,
+            "input": 2515,
+            "output": 42,
+            "cost": 0,
+            "answer": {
+              "finding": "rename",
+              "step": "3",
+              "label": "Save CSV file",
+              "source": "controls",
+              "reason": "The button text changed from 'Export' to 'Save CSV file'."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "R26",
+      "pixels": 4,
+      "max": 40,
+      "hashes": [
+        "30ecdf7cf14f610a42c23d7f9c92e2a568f49274e2c18d27e69a98c3912ca122",
+        "30ecdf7cf14f610a42c23d7f9c92e2a568f49274e2c18d27e69a98c3912ca122"
+      ],
+      "results": [
+        {
+          "model": "qwen3.5:4b",
+          "method": "pictures",
+          "action": "keep",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b",
+            "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+            "ms": 2480,
+            "input": 721,
+            "output": 51,
+            "cost": 0,
+            "answer": {
+              "finding": "same",
+              "step": "3",
+              "label": "",
+              "source": "image",
+              "reason": "The button text and position are identical in both images."
+            }
+          }
+        },
+        {
+          "model": "qwen3.5:4b",
+          "method": "controls",
+          "action": "keep",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b",
+            "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+            "ms": 2279,
+            "input": 827,
+            "output": 53,
+            "cost": 0,
+            "answer": {
+              "finding": "same",
+              "step": "3",
+              "label": "",
+              "source": "controls",
+              "reason": "The button text and position remain identical in both images."
+            }
+          }
+        },
+        {
+          "model": "qwen3.5:4b",
+          "method": "replay",
+          "action": "defect",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3.5:4b",
+            "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+            "ms": 2823,
+            "input": 853,
+            "output": 51,
+            "cost": 0,
+            "answer": {
+              "finding": "same",
+              "step": "3",
+              "label": "",
+              "source": "controls",
+              "reason": "The button text and position remain identical in both images."
+            }
+          }
+        },
+        {
+          "model": "qwen3-vl:4b-instruct",
+          "method": "pictures",
+          "action": "keep",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3-vl:4b-instruct",
+            "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "ms": 936,
+            "input": 2385,
+            "output": 37,
+            "cost": 0,
+            "answer": {
+              "finding": "same",
+              "step": "3",
+              "label": "Save report",
+              "source": "image",
+              "reason": "The button text and position remain unchanged between the two images."
+            }
+          }
+        },
+        {
+          "model": "qwen3-vl:4b-instruct",
+          "method": "controls",
+          "action": "keep",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3-vl:4b-instruct",
+            "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "ms": 1069,
+            "input": 2491,
+            "output": 41,
+            "cost": 0,
+            "answer": {
+              "finding": "same",
+              "step": "3",
+              "label": "Save report",
+              "source": "controls",
+              "reason": "The button text and position remain unchanged between the old and new report images."
+            }
+          }
+        },
+        {
+          "model": "qwen3-vl:4b-instruct",
+          "method": "replay",
+          "action": "defect",
+          "same": true,
+          "reply": {
+            "provider": "ollama",
+            "model": "qwen3-vl:4b-instruct",
+            "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "ms": 884,
+            "input": 2517,
+            "output": 35,
+            "cost": 0,
+            "answer": {
+              "finding": "same",
+              "step": "3",
+              "label": "",
+              "source": "controls",
+              "reason": "The button text and position remain unchanged between the two images."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

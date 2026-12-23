@@ -1,0 +1,246 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font-size: calc(100vw / 654);
+  --accent: #5846ce;
+  color: #24243b;
+  background: #fcfcfd;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+body {
+  margin: 0;
+  font-size: 16rem;
+}
+button,
+select {
+  cursor: pointer;
+  border: 0;
+  font: inherit;
+  color: inherit;
+}
+select {
+  background: transparent;
+  appearance: none;
+}
+header,
+nav,
+.heading,
+.filters,
+label,
+strong,
+[role='group'],
+button,
+.area {
+  display: flex;
+  align-items: center;
+}
+header {
+  padding: 0 26rem;
+  height: 62rem;
+  border-bottom: 1rem solid #e4e4eb;
+  gap: 57rem;
+}
+strong {
+  font-size: 20rem;
+  letter-spacing: -0.9rem;
+  gap: 7rem;
+  font-family: 'Avenir Next', 'Helvetica Neue', sans-serif;
+}
+svg {
+  width: 16rem;
+  height: 16rem;
+  flex: none;
+  pointer-events: none;
+}
+strong svg {
+  width: 26rem;
+  height: 26rem;
+  color: var(--accent);
+}
+nav {
+  height: 100%;
+  gap: 30rem;
+}
+nav button {
+  background: none;
+  padding: 3rem 0 0;
+  height: 100%;
+  font-size: 14rem;
+  font-weight: 500;
+  color: #73768a;
+  border-bottom: 3rem solid transparent;
+}
+button[aria-current] {
+  border-color: var(--accent);
+  color: #44398c;
+}
+header b {
+  margin-left: auto;
+  background: #edeafb;
+  border-radius: 6rem;
+  font:
+    700 13rem Menlo,
+    monospace;
+  color: #5041a7;
+  padding: 7rem 13rem;
+}
+main,
+section {
+  padding: 20rem 27rem 0;
+  position: relative;
+}
+h1,
+.heading select {
+  margin: 0;
+  padding: 0;
+  line-height: 40rem;
+  font-weight: 700;
+  font-size: 29rem;
+  letter-spacing: -1rem;
+}
+.heading {
+  justify-content: space-between;
+}
+[role='group'] {
+  gap: 8rem;
+}
+button[type='submit'],
+#go {
+  color: #fff;
+  background: var(--accent);
+  padding: 0 20rem;
+  min-width: 110rem;
+  height: 41rem;
+  border-radius: 7rem;
+  gap: 9rem;
+  justify-content: center;
+  font-size: 15rem;
+  font-weight: 500;
+}
+button[type='submit']:hover,
+#go:hover {
+  filter: brightness(0.92);
+}
+.filters {
+  gap: 12rem;
+  padding: 5rem 0 20rem;
+  border-bottom: 1rem solid #e1e4ea;
+}
+.filters label {
+  position: relative;
+  background: white;
+}
+.filters svg {
+  position: absolute;
+  left: 9rem;
+  color: #61667c;
+}
+.filters svg:last-child {
+  left: auto;
+  right: 8rem;
+}
+.filters select {
+  border: 1rem solid #dcdde6;
+  height: 34rem;
+  font-size: 14rem;
+  font-weight: 500;
+  border-radius: 7rem;
+  padding: 0 34rem;
+  min-width: 104rem;
+}
+.filters label + label select {
+  min-width: 206rem;
+}
+article {
+  display: grid;
+  grid-template-columns: 190rem 1fr;
+  gap: 16rem;
+  padding-top: 21rem;
+  height: 182rem;
+}
+small {
+  font-size: 14rem;
+  font-weight: 500;
+  color: #62677a;
+}
+output {
+  display: block;
+  font-weight: bold;
+  font-size: 38rem;
+  letter-spacing: -1.5rem;
+  margin-top: 4rem;
+}
+.orders {
+  margin-top: 7rem;
+  color: #42465a;
+}
+.area {
+  display: inline-flex;
+  background: #eeedfa;
+  padding: 6rem 12rem;
+  border-radius: 6rem;
+  color: #504491;
+  font-size: 14rem;
+  gap: 7rem;
+  margin-top: 20rem;
+}
+main:has([role='group'][style*='absolute']) .area {
+  display: none;
+}
+.chart {
+  position: relative;
+  margin: 5rem 0 0 24rem;
+  display: flex;
+  height: 115rem;
+  justify-content: space-around;
+  align-items: flex-end;
+}
+.rule {
+  border-top: 1rem dashed #dfe1ec;
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1rem;
+}
+.rule span,
+.bar span {
+  font-size: 12rem;
+  position: absolute;
+  color: #61657a;
+  font-weight: 500;
+}
+.rule span {
+  right: calc(100% + 10rem);
+  top: -8rem;
+}
+.bar {
+  width: 28rem;
+  border-radius: 4rem 4rem 0 0;
+  background: #a69aee;
+  position: relative;
+}
+.bar.active {
+  background: var(--accent);
+}
+.bar span {
+  width: 46rem;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -23rem;
+  text-align: center;
+}
+[hidden] {
+  display: none !important;
+}
+#home,
+#stores {
+  margin: 28rem 0;
+  padding: 35rem 28rem;
+}
+section p {
+  color: #5b6274;
+  font-size: 17rem;
+  line-height: 1.5;
+  margin-bottom: 26rem;
+}

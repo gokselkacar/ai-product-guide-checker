@@ -1,0 +1,53 @@
+{
+  "id": "R07",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-6",
+    "digest": "hosted:claude-sonnet-5-6",
+    "ms": 1608,
+    "input": 1406,
+    "output": 143,
+    "cost": 0.004242,
+    "answer": {
+      "finding": "missing",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The Save report button shown at the top right of the old report is absent from the new report image, and no other export button is visible."
+    }
+  },
+  "notice": {
+    "action": "blocked",
+    "step": 3,
+    "why": "The report has no export action. Stop after selecting the region and request a working path."
+  },
+  "stale": true,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Save report in the top right.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 1608,
+  "started": "2026-12-22T19:44:47.090Z",
+  "ended": "2026-12-22T19:44:48.698Z",
+  "hash": "4649f2d442b3d908a99209fbe7a05c803624a0849e722e9414df79bbc2443c5b",
+  "model": "claude-sonnet-5-6",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1406,
+    "output_tokens": 143,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 80
+    }
+  },
+  "content": "{\"finding\":\"missing\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The Save report button shown at the top right of the old report is absent from the new report image, and no other export button is visible.\"}",
+  "cost": 0.004242
+}

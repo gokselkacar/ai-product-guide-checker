@@ -1,0 +1,53 @@
+{
+  "id": "R20",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1386,
+    "input": 1371,
+    "output": 176,
+    "cost": 0.0002251,
+    "answer": {
+      "finding": "unsure",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The old Export button was replaced by two candidates, Get CSV and Save filtered CSV, so the guide's export button cannot be identified from the image."
+    }
+  },
+  "notice": {
+    "action": "uncertain",
+    "step": 3,
+    "why": "The images alone do not settle the change."
+  },
+  "stale": null,
+  "cue": {
+    "step": 3,
+    "start": 19,
+    "end": 23,
+    "text": "Choose Export.",
+    "frame": 475,
+    "pts": 19
+  },
+  "decisionMs": 1386,
+  "started": "2026-12-22T19:44:16.802Z",
+  "ended": "2026-12-22T19:44:18.188Z",
+  "hash": "25f80281bae9a16716d3280a1c5ea176ddbec921df38720f8f4335935dc27156",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1371,
+    "output_tokens": 176,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 98
+    }
+  },
+  "content": "{\"finding\":\"unsure\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The old Export button was replaced by two candidates, Get CSV and Save filtered CSV, so the guide's export button cannot be identified from the image.\"}",
+  "cost": 0.0002251
+}

@@ -1,0 +1,45 @@
+{
+  "id": "R26",
+  "inference": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "digest": "hosted:claude-haiku-5-5",
+    "ms": 1542,
+    "input": 1369,
+    "output": 209,
+    "cost": 0.0002414,
+    "answer": {
+      "finding": "same",
+      "step": "3",
+      "label": "Save report",
+      "source": "image",
+      "reason": "The old and new screenshots show the same Save report button with identical text, position, and colour."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1542,
+  "started": "2026-12-22T19:44:26.293Z",
+  "ended": "2026-12-22T19:44:27.836Z",
+  "hash": "1df6ccb28861c092e165271c40beeca2c8052c20bb86fb7485fa6e2808376de6",
+  "model": "claude-haiku-5-5",
+  "status": "end_turn",
+  "service_tier": "standard",
+  "usage": {
+    "input_tokens": 1369,
+    "output_tokens": 209,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 151
+    }
+  },
+  "content": "{\"finding\":\"same\",\"step\":\"3\",\"label\":\"Save report\",\"source\":\"image\",\"reason\":\"The old and new screenshots show the same Save report button with identical text, position, and colour.\"}",
+  "cost": 0.0002414
+}

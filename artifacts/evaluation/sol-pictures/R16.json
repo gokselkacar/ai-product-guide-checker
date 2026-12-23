@@ -1,0 +1,53 @@
+{
+  "id": "R16",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "digest": "hosted:gpt-6.2-sol",
+    "ms": 1885,
+    "input": 933,
+    "output": 46,
+    "cost": 0.002326,
+    "answer": {
+      "finding": "unsure",
+      "step": "3",
+      "label": "",
+      "source": "image",
+      "reason": "The new report shows two export buttons: “Get CSV” and “Save filtered CSV”."
+    }
+  },
+  "notice": {
+    "action": "uncertain",
+    "step": 3,
+    "why": "The images alone do not settle the change."
+  },
+  "stale": null,
+  "cue": {
+    "step": 3,
+    "start": 18,
+    "end": 22,
+    "text": "Choose Get file in the top right.",
+    "frame": 450,
+    "pts": 18
+  },
+  "decisionMs": 1885,
+  "started": "2026-12-22T19:07:19.940Z",
+  "ended": "2026-12-22T19:07:21.825Z",
+  "hash": "ab31969c15a70397c5c9f02d49174f8a3acaebf06304fde1d6eb981334d69a2e",
+  "model": "gpt-6.2-sol",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 933,
+    "output_tokens": 46,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "content": "{\"finding\":\"unsure\",\"step\":\"3\",\"label\":\"\",\"source\":\"image\",\"reason\":\"The new report shows two export buttons: “Get CSV” and “Save filtered CSV”.\"}",
+  "cost": 0.002326
+}

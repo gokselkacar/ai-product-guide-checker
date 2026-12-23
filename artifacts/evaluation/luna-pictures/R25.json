@@ -1,0 +1,45 @@
+{
+  "id": "R25",
+  "inference": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "digest": "hosted:gpt-6-luna",
+    "ms": 1981,
+    "input": 911,
+    "output": 99,
+    "cost": 0.00014060000000000003,
+    "answer": {
+      "finding": "moved",
+      "step": "3",
+      "label": "Export",
+      "source": "image",
+      "reason": "The Export button moved from the upper right to beneath the net sales summary."
+    }
+  },
+  "notice": {
+    "action": "keep",
+    "step": 3,
+    "why": "The model saw no need for a wording change. The file was not checked."
+  },
+  "stale": false,
+  "decisionMs": 1981,
+  "started": "2026-12-22T19:21:49.524Z",
+  "ended": "2026-12-22T19:21:51.504Z",
+  "hash": "dc7721e87a1cb7d8596cacae163be89df42f42f4ffcbcd7710972d8640bbbe5d",
+  "model": "gpt-6-luna",
+  "status": "completed",
+  "service_tier": "default",
+  "usage": {
+    "input_tokens": 911,
+    "output_tokens": 99,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0
+    },
+    "output_tokens_details": {
+      "reasoning_tokens": 53
+    }
+  },
+  "content": "{\"finding\":\"moved\",\"step\":\"3\",\"label\":\"Export\",\"source\":\"image\",\"reason\":\"The Export button moved from the upper right to beneath the net sales summary.\"}",
+  "cost": 0.00014060000000000003
+}
